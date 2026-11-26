@@ -1,0 +1,15 @@
+
+ //nombre de stocks
+ nbstock=3;
+ 
+//les couts
+cost=[45,40,35];
+
+//max tons
+ma=[800,500,700];
+
+//la teneur en P2O5
+P=[0.30,0.26,0.25];
+
+//la teneur en MgO
+Mg=[0.012,0.010,0.020];
