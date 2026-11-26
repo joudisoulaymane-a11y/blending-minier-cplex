@@ -118,5 +118,5 @@ Les modèles sont de petite taille (3 variables pour le cas A, 20 pour le cas B)
 ## Auteur
  
 Soulaymane JOUDI - Élève-ingénieur INSEA, Sciences de la Décision et Recherche Opérationnelle
-Contact : joudisoulaymane@gmail.ma
+Contact : joudisoulaymane@gmail.com
  
